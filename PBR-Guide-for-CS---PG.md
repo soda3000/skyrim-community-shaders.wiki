@@ -3,6 +3,6 @@
 * PG = ParallaxGen aka PG Patcher
 
 # Material Standards
-## Cloth & Fabrics
-### Transparency
+## Transparency
+### Nif
 * NiAlphaProperty - don't use blending flag. This flag removes shadow casting from the object.
