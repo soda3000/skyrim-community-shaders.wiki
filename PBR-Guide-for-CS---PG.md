@@ -34,5 +34,11 @@
   * Shader Flags 2 -> [Value]:
     * [x] ZBuffer_Write
   * Alpha -> [Value] = "0.95" - Can be tweaked per use case. This is the main transparency modifier for the BSTriShape. If using Extended Translucency Anisotropic Shading, 0.95 is a decent value for fabrics to show some light without looking plastic.
-
-
+### PG Patcher JSON file
+* In the mod folder, create a json file: [mod_name]/PBRNifPatcher/[your_json_name].json
+* "subsurface": true
+* "subsurface_opacity": 0.15 - Can tweak per use case. When using the albedo as the '[texture]_s' map, higher values appear to make the fabric facing away from the light become darker, while lower values make it appear as a light version of the albedo.
+* "fuzz": { 
+  * "texture": true, - Requires a '[texture]_f' DDS texture (can use a copy of albedo).
+  * "weight": 1.5 - Can tweak per use case. If '[texture]_f' is a copy of the albedo, higher value makes the specular color resemble the albedo color more than the default white.
+}
