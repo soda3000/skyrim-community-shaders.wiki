@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-02-27 19:00:35)
+# Buffer Table (generated on 2026-02-28 15:14:31)
 
 |Register|Feature|                 Type                |                 Name                 |                                                                                                                            File                                                                                                                            |Shaders|                             Struct Analysis                             |
 |--------|-------|-------------------------------------|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
@@ -42,6 +42,7 @@ DEBUG INFORMATION (hidden):
 |   b1   |       |              `cbuffer`              |              PerMaterial             |                                [skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl:369](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl#L369)                                | P+V+VR|                 [Unmatched](#hlsl-permaterial-waterhlsl)                |
 |   b1   |       |              `cbuffer`              |                SSGICB                |                 [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/common.hlsli:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/common.hlsli#L26)                 | P+V+VR|                  [Unmatched](#hlsl-ssgicb-commonhlsli)                  |
 |   b1   |       |              `cbuffer`              |             StereoBlendCB            |                      [skyrim-community-shaders/build/ALL/aio/Shaders/VR/StereoBlendCS.hlsl:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/VR/StereoBlendCS.hlsl#L21)                      | P+V+VR|            [Unmatched](#hlsl-stereoblendcb-stereoblendcshlsl)           |
+|   b1   |       |              `cbuffer`              |             StereoSyncCB             |       [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl#L20)       | P+V+VR|             [Unmatched](#hlsl-stereosynccb-stereosynccshlsl)            |
 |   b1   |       |              `cbuffer`              |                VLData                |           [skyrim-community-shaders/build/ALL/aio/Shaders/ISVolumetricLightingBlurHCS.hlsl:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISVolumetricLightingBlurHCS.hlsl#L21)           | P+V+VR|        [Unmatched](#hlsl-vldata-isvolumetriclightingblurhcshlsl)        |
 |   b1   |       |              `cbuffer`              |                VLData                |           [skyrim-community-shaders/build/ALL/aio/Shaders/ISVolumetricLightingBlurVCS.hlsl:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISVolumetricLightingBlurVCS.hlsl#L21)           | P+V+VR|        [Unmatched](#hlsl-vldata-isvolumetriclightingblurvcshlsl)        |
 |   b1   |       |              `cbuffer`              |             WindowBuffer             |           [skyrim-community-shaders/build/ALL/aio/Shaders/Menu/BackgroundBlurComposite.hlsl:4](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Menu/BackgroundBlurComposite.hlsl#L4)           | P+V+VR|       [Unmatched](#hlsl-windowbuffer-backgroundblurcompositehlsl)       |
@@ -348,6 +349,7 @@ DEBUG INFORMATION (hidden):
 |   t0   |       |         `Texture2D<float4>`         |                Src0Tex               |                        [skyrim-community-shaders/build/ALL/aio/Shaders/ISDoubleVision.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDoubleVision.hlsl#L15)                        | P+V+VR|                                                                         |
 |   t0   |       |         `Texture2D<float4>`         |                Src0Tex               |                                 [skyrim-community-shaders/build/ALL/aio/Shaders/ISMap.hlsl:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISMap.hlsl#L13)                                 | P+V+VR|                                                                         |
 |   t0   |       |         `Texture2D<float4>`         |                Src0Tex               |                          [skyrim-community-shaders/build/ALL/aio/Shaders/ISRefraction.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISRefraction.hlsl#L17)                          | P+V+VR|                                                                         |
+|   t0   |       |          `Texture2D<float>`         |            SrcDepthTexture           |       [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl#L15)       | P+V+VR|                                                                         |
 |   t0   |       |         `Texture2D<float2>`         |                TAAMask               |             [skyrim-community-shaders/build/ALL/aio/Shaders/Upscaling/EncodeTexturesCS.hlsl:9](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Upscaling/EncodeTexturesCS.hlsl#L9)             | P+V+VR|                                                                         |
 |   t0   |       |         `Texture2D<float4>`         |            TexBaseSampler            |                               [skyrim-community-shaders/build/ALL/aio/Shaders/Effect.hlsl:418](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Effect.hlsl#L418)                               | P+V+VR|                                                                         |
 |   t0   |       |         `Texture2D<float4>`         |            TexBaseSampler            |                             [skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl:393](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl#L393)                             | P+V+VR|                                                                         |
@@ -1977,7 +1979,20 @@ DEBUG INFORMATION (hidden):
 
 ### Summary:
 
-*   Total HLSL Fields: 11
+*   Total HLSL Fields: 9
+*   Status: Unmatched
+
+***
+
+## HLSL `StereoSyncCB` (StereoSyncCS.hlsl)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/StereoSyncCS.hlsl#L20)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 2
 *   Status: Unmatched
 
 ***
